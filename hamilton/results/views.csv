@@ -1,0 +1,5 @@
+source,challenge,accepted,trials,bytes,median_generation_ns
+real,0,1000,1000,1211,31292.0
+real,1,1000,1000,891,32875.0
+simulated,0,1000,1000,1211,31792.0
+simulated,1,1000,1000,891,34417.0
